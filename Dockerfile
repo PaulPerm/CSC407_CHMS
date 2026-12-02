@@ -6,7 +6,7 @@ RUN apt-get update && apt-get install -y git unzip libzip-dev \
  && docker-php-ext-install pdo_mysql zip
 
 #laravel routng needs mod_reqrite
-RUN a2enmod rewrite
+RUN a2enmod rewrite ssl
 
 #apache config points the site at /public
 COPY docker/apache/000-default.conf /etc/apache2/sites-available/000-default.conf
