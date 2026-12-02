@@ -21,7 +21,6 @@ class Contact extends Model
     {
         return $this->hasMany(Donation::class,'Donor_ID', 'Donor_ID');
     }
-
     public function events(): BelongsToMany
     {
         return $this->belongsToMany(Event::class,'event_participants','Contact_ID','Event_ID');

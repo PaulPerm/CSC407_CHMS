@@ -6,9 +6,8 @@ use App\Http\Controllers\EventController;
 use App\Http\Controllers\DonationController;
 use App\Http\Controllers\ParticipantController;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+
+Route::redirect('/','/people');
 
 Route::get('/people', [ContactController::class, 'index'])->name('people.index');
 

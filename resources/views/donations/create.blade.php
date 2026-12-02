@@ -14,7 +14,7 @@
 
         <div class="mb-3">
             <label for="Donation_Amount" class="form-label">Amount</label>
-            <input type="number" step="0.01" min="0.01" id="Donation_Amount" name="Donation_Amount" class="form-control" value="{{ old('Donation_Amount') }}">
+            <input type="number" step="1.00" min="0.01" id="Donation_Amount" name="Donation_Amount" class="form-control" value="{{ old('Donation_Amount') }}">
             @error('Donation_Amount') <p class="text-danger">{{ $message }}</p> @enderror
         </div>
 
